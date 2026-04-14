@@ -1,0 +1,9 @@
+/build/
+/.idea/
+/.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+outlet.out
+inlet.in
